@@ -85,4 +85,99 @@ License：GPL-2.0
 
 # ForeverAuras 1.4.28 — Simplified Chinese Localization
 
-English version coming soon.
+**Target Version: WoW Forever · ForeverAuras 1.4.28**
+ForeverAuras 1.4.28 — Simplified Chinese Localization
+
+Target Version: WoW Forever · ForeverAuras 1.4.28
+
+This is an independent Simplified Chinese community localization based on ForeverAuras 1.4.28, originally released by Neroxrw.
+
+The purpose of this project is to make the addon interface easier to understand and use for Simplified Chinese-speaking players.
+
+This is an unofficial community localization and is not affiliated with or endorsed by the original author.
+
+Project Information
+
+Original Project: ForeverAuras
+
+Original Author: Neroxrw
+
+Base Version: 1.4.28
+
+Localization: Simplified Chinese (zhCN)
+
+Target Game: World of Warcraft Forever
+
+Project Type: Unofficial community localization
+
+Localization
+
+This project focuses on translating player-facing interface text, including:
+
+Main addon interface and configuration options
+
+Common features, settings, and UI messages
+
+Selected descriptions and tooltips
+
+Consistent Simplified Chinese terminology
+
+Original functionality, internal identifiers, code structure, and necessary English keys are preserved wherever possible to avoid affecting addon behavior.
+
+Note: A small amount of English text may remain, particularly in hardcoded interface text or internal messages.
+
+Version & Compatibility
+
+This localization is based specifically on ForeverAuras 1.4.28.
+
+Compatibility with other versions is not guaranteed.
+
+Compatibility with versions 1.4.29 and later is not guaranteed.
+
+Upstream updates are not automatically incorporated.
+
+Users of other versions should use the corresponding original addon release.
+
+This is an independent localization for version 1.4.28. Ongoing synchronization with upstream releases is not promised.
+
+Download & Installation
+
+The recommended download method is the complete archive provided in the repository's Releases section:
+
+ForeverAuras-1.4.28-zhCN.7z
+
+Installation:
+
+Download the .7z archive.
+
+Extract it using 7-Zip or another archive utility.
+
+Place the extracted addon folder in the WoW Forever client's Interface/AddOns/ directory.
+
+Make sure the folder structure is correct and avoid nested duplicate folders.
+
+Launch the game and enable ForeverAuras in the addon list.
+
+Enter /fa in-game to open the addon settings.
+
+If the original addon is already installed, back up its folder before replacing it with this localized version.
+
+Maintenance
+
+This is an independent localization project based on the fixed 1.4.28 release.
+
+The localization contributor is not the original addon developer and does not maintain the original addon's functionality or development.
+
+Future localization updates may be considered at the contributor's discretion, but ongoing maintenance is not guaranteed.
+
+Changes to addon functionality, interface elements, or internal structures in later upstream releases may require additional localization work.
+
+Credits & License
+
+Thanks to Neroxrw and the original WeakAuras2 developers and contributors.
+
+ForeverAuras is a modified version of WeakAuras2. This localization follows the original project's GPL-2.0 licensing requirements.
+
+Copyright of the original project and its components remains with their respective authors. This repository provides Simplified Chinese localization contributions only and does not claim authorship or original copyright of the addon.
+
+License: GPL-2.0
