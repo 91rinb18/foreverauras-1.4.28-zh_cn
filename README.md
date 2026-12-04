@@ -2,8 +2,7 @@
 
 <a id="chinese"></a>
 
-# 魔兽世界·无限（永恒）ForeverAuras 1.4.28 — 简体中文版
-# 魔兽世界·无限（永恒）ForeverAuras 1.4.28 — 简体中文版
+# 魔兽世界·无限（永恒）ForeverAuras插件 1.4.28 — 简体中文版
 
 **仅适用版本：WoW Forever · ForeverAuras 1.4.28**
 
