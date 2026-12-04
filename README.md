@@ -79,3 +79,10 @@ ForeverAuras 是基于 WeakAuras2 修改而来的项目。本汉化版本遵循�
 原项目及其相关代码的版权归各自原作者所有。本仓库仅提供简体中文本地化贡献，不主张原插件的作者身份或原始版权。
 
 License：GPL-2.0
+---
+
+<a id="english"></a>
+
+# ForeverAuras 1.4.28 — Simplified Chinese Localization
+
+English version coming soon.
