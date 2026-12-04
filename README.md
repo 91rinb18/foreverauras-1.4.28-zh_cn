@@ -4,7 +4,7 @@
 
 # 魔兽世界·无限（永恒）ForeverAuras插件 1.4.28 — 简体中文版
 
-**仅适用版本：WoW Forever · ForeverAuras 1.4.28**
+**仅适用版本：WoW Forever · ForeverAuras 1.4.28（26-12-2）**
 
 基于原作者 **Neroxrw** 发布的 ForeverAuras 1.4.28 制作的简体中文社区汉化版本，旨在为中文玩家提供更容易理解和使用的插件界面。
 
