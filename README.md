@@ -86,9 +86,6 @@ License：GPL-2.0
 # ForeverAuras 1.4.28 — Simplified Chinese Localization
 
 **Target Version: WoW Forever · ForeverAuras 1.4.28**
-ForeverAuras 1.4.28 — Simplified Chinese Localization
-
-Target Version: WoW Forever · ForeverAuras 1.4.28
 
 This is an independent Simplified Chinese community localization based on ForeverAuras 1.4.28, originally released by Neroxrw.
 
